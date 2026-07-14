@@ -1,0 +1,60 @@
+==========================================================
+  HijabRN Mini E-Commerce - All-In-One
+  Laravel 10 Backend + React Vite Frontend
+  Pemrograman Web Lanjut
+==========================================================
+
+ISI FOLDER INI:
+  SETUP.bat       <- Klik 2x untuk install otomatis
+  hijabrn-files/  <- File Laravel (controller, model, dll)
+  frontend/       <- React Vite
+
+==========================================================
+CARA PAKAI (XAMPP)
+==========================================================
+
+LANGKAH 1:
+  Pindahkan folder ini ke: C:\xampp\htdocs\
+  (atau di mana saja yang kamu mau)
+
+LANGKAH 2:
+  Buka phpMyAdmin, buat database baru:
+  Nama: hijabrn
+
+LANGKAH 3:
+  Klik 2x file SETUP.bat
+  Script akan otomatis:
+  - Install Laravel 10 baru
+  - Copy semua file HijabRN
+  - Copy React frontend
+  - Jalankan migration + seeder
+  - Jalankan php artisan serve
+
+LANGKAH 4:
+  Buka terminal baru:
+  cd hijabrn\frontend
+  npm install
+  npm run dev
+
+  Buka browser: http://localhost:5173
+
+==========================================================
+AKUN LOGIN
+==========================================================
+  Admin : icharosyita@gmail.com  / password123
+  User  : ifana@gmail.com        / password123
+  User  : salsabila@gmail.com    / password123
+
+==========================================================
+KALAU SETUP.bat TIDAK BISA JALAN
+==========================================================
+  Jalankan manual:
+  1. composer create-project laravel/laravel:^10 hijabrn
+  2. xcopy hijabrn-files\* hijabrn\ /E /Y
+  3. xcopy frontend hijabrn\frontend\ /E /Y
+  4. cd hijabrn
+  5. php artisan key:generate
+  6. (buat database 'hijabrn' di phpMyAdmin)
+  7. php artisan migrate --seed
+  8. php artisan storage:link
+  9. php artisan serve
